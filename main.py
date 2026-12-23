@@ -1,6 +1,6 @@
 import os
 
-# Challenger: microwave mayo soufflé, emulsion puffs one egg in a mug.
+# Challenger: microwave emulsion soufflé; mayo puffs one egg in a mug.
 TEXT = (
     "Whisk one egg with 1 tablespoon mayonnaise in a mug, microwave "
     "45 seconds: it puffs into a fluffy, custardy soufflé that "
